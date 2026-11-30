@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Built Side by Side With AI // RE3</title>
+  <meta name="description" content="Yes, I use AI. Here's how I work with it, why it's a great tool, and where I draw the line.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2305070d%22/><text x=%2250%22 y=%2272%22 font-size=%2260%22 font-family=%22monospace%22 fill=%22%2300e5ff%22 text-anchor=%22middle%22>R3</text></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="bg-fixed"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-scanlines"></div>
+  <canvas id="particles"></canvas>
+  <div id="cursor-glow"></div>
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main style="padding-top:74px">
+    <section class="section-sm">
+      <div class="container">
+        <article class="article reveal">
+          <a class="back-link" href="../blog.html">← Back to the log</a>
+          <div class="article-head">
+            <div class="article-meta">2026.11.30 // PROCESS // 5 MIN READ</div>
+            <h1>Built Side by Side With AI</h1>
+            <p style="font-size:18px">Yes, I use AI. Let me be specific about how, why, and where I draw the line.</p>
+            <p style="margin-top:18px"><span class="tag cyan">AI-ASSISTED</span> <span class="tag">TRANSPARENCY</span></p>
+          </div>
+
+          <div class="article-body">
+            <p>Every project on this site was built with AI involved. Not quietly, not in the background — I'm saying it plainly here because hiding how you work is just a different kind of dishonesty, and I care about being straight with people.</p>
+
+            <h2>What "side by side" actually means</h2>
+            <p>I don't hand a prompt to a machine and walk away. I code <em>with</em> it the way you'd work with a fast, tireless pair programmer. I drive. I decide what gets built, what the architecture looks like, and what ships. The AI accelerates the parts that slow me down.</p>
+            <p>In practice that looks like: drafting boilerplate while I think about the hard part, rubber-ducking a bug at 2am, getting a working example of an API I've never touched, or having something to argue with when I'm stuck in a bad approach.</p>
+
+            <h2>Why it's genuinely a great tool</h2>
+            <ul>
+              <li><strong>It lowers the barrier.</strong> Things that used to take a week of reading docs now take an afternoon. That means more people can build, and that's a good thing.</li>
+              <li><strong>It kills the boring parts.</strong> Config files, glue code, refactors that are tedious but obvious — it eats those so I can spend my attention on decisions.</li>
+              <li><strong>It's a patient teacher.</strong> I've learned more about shader compilation and process management in the last few months than I would have alone, because I could ask "why" a hundred times without feeling dumb.</li>
+            </ul>
+
+            <h2>Where I draw the line</h2>
+            <p>This part matters more than the rest. AI makes things easier, and easy is exactly where people get lazy.</p>
+            <blockquote>If you can't explain the code, you don't own it.</blockquote>
+            <p>So the rules I hold myself to:</p>
+            <ol>
+              <li><strong>Understand it before it ships.</strong> I read what gets generated. If I don't understand a line, I don't keep it — I ask, I test, I learn it.</li>
+              <li><strong>Verify everything.</strong> AI is confidently wrong all the time. Tests, running the thing, and reading the source catch what the model won't.</li>
+              <li><strong>Never outsource the thinking.</strong> Architecture, trade-offs, and "should this even exist?" are mine to decide. A model can suggest; it can't be accountable.</li>
+              <li><strong>Don't depend on it.</strong> The goal is to be a better developer, not a better prompter. I want the skills to be mine — so on the days the tool isn't there, I still know how to build.</li>
+            </ol>
+
+            <h2>It's not magic, and it's not a replacement</h2>
+            <p>A model will happily write you a launcher that doesn't compile, a build system with circular dependencies, or a "fix" that quietly breaks three other things. Project Miami on this site is literally a broken experiment — some of that is the problem being hard, and some of it is the reality that no tool, AI included, saves you from doing the actual work of understanding.</p>
+            <p>The tool is incredible. It's also just a tool. The developer is still the one who has to know what they're doing.</p>
+
+            <h2>Why say any of this out loud</h2>
+            <p>Because the open internet I keep talking about runs on transparency. If I'm going to publish code publicly and ask people to read it, I should tell them how it was made too. No shame in using good tools — and no excuse for not understanding them.</p>
+            <p>Use AI. Use it hard. Just don't let it use you.</p>
+
+            <div class="article-nav">
+              <a class="back-link" href="../blog.html">← All entries</a>
+              <a class="back-link" href="welcome.html">Next entry →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

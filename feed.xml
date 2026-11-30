@@ -3,10 +3,18 @@
 <channel>
   <title>RE3 // The Log</title>
   <link>https://iamre3.github.io/iamre3/</link>
-  <description>Field notes from Re3 — what I'm working on, what I learned, and what broke.</description>
+  <description>Field notes from Re3 — what I'm building, what I learned, and what broke.</description>
   <language>en</language>
   <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
   <atom:link href="https://iamre3.github.io/iamre3/feed.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>Built Side by Side With AI</title>
+    <link>https://iamre3.github.io/iamre3/posts/ai-and-me.html</link>
+    <guid>https://iamre3.github.io/iamre3/posts/ai-and-me.html</guid>
+    <pubDate>Sat, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Yes, I use AI — here's how I work with it, why it's a great tool, and where I draw the line.</description>
+  </item>
 
   <item>
     <title>Signal Found: Starting the Log</title>
@@ -22,14 +30,6 @@
     <guid>https://iamre3.github.io/iamre3/posts/sonora-deep-dive.html</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <description>The thinking behind a music player that refuses to be a social network.</description>
-  </item>
-
-  <item>
-    <title>Project Miami — A Broken GTA VI Launcher Experiment</title>
-    <link>https://iamre3.github.io/iamre3/posts/project-miami.html</link>
-    <guid>https://iamre3.github.io/iamre3/posts/project-miami.html</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Native rendering, shader recompilation, and why the GTA VI launcher is currently broken.</description>
   </item>
 </channel>
 </rss>

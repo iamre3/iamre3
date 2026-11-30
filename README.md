@@ -27,6 +27,18 @@ Every post is a single HTML file. Every project links to public source. No CMS, 
 
 ---
 
+## 🤖 AI use — up front
+
+Yes, I use AI, and I want to say so plainly. I code **side by side with it** — it's a great tool that makes building faster and more fun, but it's not a replacement.
+
+- I write the ideas, the architecture, and the decisions; AI accelerates the tedious parts.
+- I read, verify, and understand everything before it ships — if I can't explain it, I don't own it.
+- It lowers the barrier to building, but I won't depend on it. The skills are mine.
+
+Full transparency: [Read the post →](https://iamre3.github.io/iamre3/posts/ai-and-me.html)
+
+---
+
 ## ⚙️ What I'm building
 
 | Project | What it is | Status |

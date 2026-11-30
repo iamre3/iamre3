@@ -14,6 +14,7 @@ Technical notes for the site at https://iamre3.github.io/iamre3/
 ├── about.html          # About page
 ├── contact.html        # Contact page
 ├── posts/              # One HTML file per blog post
+│   ├── ai-and-me.html
 │   ├── welcome.html
 │   ├── sonora-deep-dive.html
 │   └── project-miami.html
