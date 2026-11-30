@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Miami — Rebuilding the Launcher // RE3</title>
+  <meta name="description" content="Native rendering, shader recompilation, and why I didn't use Electron.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2305070d%22/><text x=%2250%22 y=%2272%22 font-size=%2260%22 font-family=%22monospace%22 fill=%22%2300e5ff%22 text-anchor=%22middle%22>R3</text></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="bg-fixed"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-scanlines"></div>
+  <canvas id="particles"></canvas>
+  <div id="cursor-glow"></div>
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main style="padding-top:74px">
+    <section class="section-sm">
+      <div class="container">
+        <article class="article reveal">
+          <a class="back-link" href="../blog.html">← Back to the log</a>
+          <div class="article-head">
+            <div class="article-meta">2026.11.24 // ENGINEERING // 7 MIN READ</div>
+            <h1>Project Miami — Rebuilding the Launcher</h1>
+            <p style="font-size:18px">Native rendering, shader recompilation, and why the obvious choice was the wrong one.</p>
+          </div>
+
+          <div class="article-body">
+            <p>Project Miami is a standalone Windows launcher for Grand Theft Auto V. It manages configuration, presentation, and execution of the game on PC — without the console dashboards, emulator menus, fake statistics, and developer clutter that usually come bundled with launchers.</p>
+
+            <h2>The obvious choice</h2>
+            <p>When you need a desktop UI, the default answer in 2026 is Electron. I went the other way. The interface renders natively with Direct2D and DirectWrite at 60 FPS. No web view, no bundled Chromium, no 200 MB of runtime for a settings window.</p>
+            <p>The result is a launcher that starts instantly, scales responsively, and doesn't feel like a website pretending to be an app.</p>
+
+            <h2>Three layers, one job each</h2>
+            <p>Miami coordinates three specialized systems behind the scenes:</p>
+            <ul>
+              <li><strong>Game Core Compatibility Layer</strong> — binds system runtime interfaces, manages memory pool allocations, and orchestrates Direct3D 12 device creation.</li>
+              <li><strong>Static Recompilation Framework</strong> — translates console GPU shaders into native desktop SPIR-V, decompresses textures, and unpacks multi-channel audio.</li>
+              <li><strong>Architecture Layer</strong> — provides system ordinal definitions and hardware abstraction shims for native Windows execution.</li>
+            </ul>
+
+            <h2>Validation before launch</h2>
+            <p>On setup, the launcher inspects the selected game directory and verifies the required master executable and data packages are present and intact. It won't launch unless authentic game files are detected. That's an intentional constraint — it keeps the compatibility layer from being blamed for a bad install.</p>
+
+            <h2>Process management</h2>
+            <p>The game runs as a monitored child process with live status polling, heartbeat tracking, and crash-guard isolation. If the game dies, Miami knows before the user does and can surface a useful state instead of a dead window.</p>
+
+            <pre><code>launcher.exe
+ ├── validate(game_dir)   # integrity gate
+ ├── init_runtime()       # D3D12 + memory pools
+ ├── recompile_shaders()  # console → SPIR-V
+ └── spawn_monitored()    # heartbeat + crash guard</code></pre>
+
+            <h2>Language mix and why</h2>
+            <p>The repository is mostly Python with significant C++ and a small amount of Assembly and HLSL. Python handles orchestration and configuration. C++ handles the native surface and runtime binding. Assembly appears where exact calling conventions matter. HLSL drives the presentation layer.</p>
+            <p>Using the right language for each layer sounds obvious, but it takes discipline not to collapse everything into one tool for the sake of consistency.</p>
+
+            <blockquote>A launcher should disappear. The best compliment is that nobody thinks about it.</blockquote>
+
+            <p>Source: <a href="https://github.com/iamre3/Project-miami" target="_blank" rel="noopener">github.com/iamre3/Project-miami</a>. Still active — expect more entries as the compatibility work continues.</p>
+          </div>
+
+          <div class="article-nav">
+            <a class="back-link" href="../blog.html">← All entries</a>
+            <a class="back-link" href="welcome.html">First entry →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

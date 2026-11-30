@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RE3 // The Log</title>
+  <meta name="description" content="Field notes from Re3 — what I'm working on, what I learned, and what broke.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2305070d%22/><text x=%2250%22 y=%2272%22 font-size=%2260%22 font-family=%22monospace%22 fill=%22%2300e5ff%22 text-anchor=%22middle%22>R3</text></svg>">
+  <link rel="alternate" type="application/rss+xml" title="RE3 Log" href="feed.xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-fixed"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-scanlines"></div>
+  <canvas id="particles"></canvas>
+  <div id="cursor-glow"></div>
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main style="padding-top:74px">
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow reveal">INDEX // 002</div>
+        <h2 class="section-title reveal">The <span>Log</span></h2>
+        <p class="section-sub reveal">Notes from the workbench. What I'm building, what I learned, and what I broke along the way.</p>
+
+        <div class="post-list">
+          <a class="post-row reveal" href="posts/welcome.html">
+            <span class="post-date">2026.11.30</span>
+            <span><span class="post-row-title">Signal Found: Starting the Log</span><span class="post-row-excerpt">Why I'm putting my work in public and what this site is for.</span></span>
+            <span class="post-arrow">↗</span>
+          </a>
+          <a class="post-row reveal" href="posts/sonora-deep-dive.html">
+            <span class="post-date">2026.11.28</span>
+            <span><span class="post-row-title">Building SONORA: Music Without the Noise</span><span class="post-row-excerpt">The thinking behind a music player that refuses to be a social network.</span></span>
+            <span class="post-arrow">↗</span>
+          </a>
+          <a class="post-row reveal" href="posts/project-miami.html">
+            <span class="post-date">2026.11.24</span>
+            <span><span class="post-row-title">Project Miami — Rebuilding the Launcher</span><span class="post-row-excerpt">Native rendering, shader recompilation, and why I didn't use Electron.</span></span>
+            <span class="post-arrow">↗</span>
+          </a>
+        </div>
+
+        <div style="margin-top:50px;display:flex;gap:16px;flex-wrap:wrap" class="reveal">
+          <a href="feed.xml" class="btn btn-ghost">Subscribe via RSS</a>
+          <a href="https://github.com/iamre3" target="_blank" rel="noopener" class="btn btn-ghost">Follow on GitHub ↗</a>
+        </div>
+
+        <div class="reveal" style="margin-top:80px;padding:30px;border:1px solid var(--line);background:var(--surface)">
+          <div class="eyebrow">ARCHIVE STATUS</div>
+          <p style="font-family:var(--mono);font-size:13px">More entries are being written. This is a manual static blog — each post is a single HTML file in <code style="color:var(--cyan)">/posts</code>. No database, no CMS, no tracking.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

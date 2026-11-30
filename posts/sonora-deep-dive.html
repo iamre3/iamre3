@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Building SONORA: Music Without the Noise // RE3</title>
+  <meta name="description" content="The thinking behind a music player that refuses to be a social network.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2305070d%22/><text x=%2250%22 y=%2272%22 font-size=%2260%22 font-family=%22monospace%22 fill=%22%2300e5ff%22 text-anchor=%22middle%22>R3</text></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="bg-fixed"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-scanlines"></div>
+  <canvas id="particles"></canvas>
+  <div id="cursor-glow"></div>
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main style="padding-top:74px">
+    <section class="section-sm">
+      <div class="container">
+        <article class="article reveal">
+          <a class="back-link" href="../blog.html">← Back to the log</a>
+          <div class="article-head">
+            <div class="article-meta">2026.11.28 // DEEP DIVE // 6 MIN READ</div>
+            <h1>Building SONORA: Music Without the Noise</h1>
+            <p style="font-size:18px">What happens when you take a music player and remove everything that isn't music.</p>
+          </div>
+
+          <div class="article-body">
+            <p>Most music apps are no longer music apps. They're discovery engines with a music player buried somewhere inside. SONORA started with a simple question: what if the player was the whole product?</p>
+
+            <h2>The premise</h2>
+            <p>SONORA turns any Android phone into a dedicated audio deck. Mounted horizontally on a charging cradle or carried on the go, it runs as a continuous, ambient listening dashboard. No algorithmic curation. No notifications. No social feeds. No "because you listened to X" cards.</p>
+            <p>Just your library, tactile controls, and lighting that responds to what you're hearing.</p>
+
+            <h2>Design decisions</h2>
+            <h3>1. Ambient palette glow</h3>
+            <p>The interface samples live album art and generates an adaptive background glow across the dashboard. It's not decoration — the color becomes a spatial anchor, so you can tell at a glance what's playing without reading a single word.</p>
+
+            <h3>2. Tactile over clever</h3>
+            <p>Every primary action has one obvious target. There's no gesture system to memorize and no hidden menu. If you can't operate it while half-asleep, it fails.</p>
+
+            <h3>3. Reactive lighting</h3>
+            <p>The visual layer responds to playback state rather than the clock. Idle is quiet. Playing is alive. That's the entire animation language.</p>
+
+            <h2>What's under the hood</h2>
+            <p>The current public build is an HTML-based front end with a deliberately small surface area. Keeping the stack minimal meant I could spend the time on behavior instead of tooling.</p>
+            <pre><code>sonora/
+├── index.html      # the whole interface
+├── styles.css      # ambient glow + reactive states
+├── app.js          # playback + palette sampling
+└── screenshots/    # what it actually looks like</code></pre>
+
+            <h2>What I'd do differently</h2>
+            <p>I underestimated how much work goes into making "simple" feel effortless. Removing features is easy; removing them while keeping the product useful is the hard part. The version on GitHub works, but there are still places where I can feel the seams.</p>
+            <p>Next pass is about tightening the palette sampling and making the lighting transitions feel less mechanical.</p>
+
+            <blockquote>Constraint isn't the absence of possibilities — it's choosing which ones deserve to exist.</blockquote>
+
+            <p>The source is public at <a href="https://github.com/iamre3/SONORA" target="_blank" rel="noopener">github.com/iamre3/SONORA</a>. Issues and pull requests welcome.</p>
+          </div>
+
+          <div class="article-nav">
+            <a class="back-link" href="../blog.html">← All entries</a>
+            <a class="back-link" href="project-miami.html">Next entry →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

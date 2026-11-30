@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RE3 // Builder of Things</title>
+  <meta name="description" content="Re3 — developer, builder, tinkerer. Projects and field notes from the terminal.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2305070d%22/><text x=%2250%22 y=%2272%22 font-size=%2260%22 font-family=%22monospace%22 fill=%22%2300e5ff%22 text-anchor=%22middle%22>R3</text></svg>">
+  <link rel="alternate" type="application/rss+xml" title="RE3 Log" href="feed.xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-fixed"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-scanlines"></div>
+  <canvas id="particles"></canvas>
+  <div id="cursor-glow"></div>
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <div class="hero-status"><span class="pulse-dot"></span> SYSTEM ONLINE // ACCEPTING IDEAS</div>
+          <h1 class="hero-title"><span class="glitch" data-text="RE3">RE3</span><span class="text-cyan">.</span></h1>
+          <div class="hero-role">&gt; I'm a <span class="typed">developer</span><span class="cursor"></span></div>
+          <p class="hero-desc">I build software that solves real problems and sometimes things that just look cool. No LinkedIn, no corporate script — just GitHub, commits, and the work itself.</p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">View Projects →</a>
+            <a href="blog.html" class="btn btn-ghost">Read the Log</a>
+          </div>
+          <div class="hero-stats">
+            <div><div class="stat-num" data-count="4">0</div><div class="stat-label">Public Repos</div></div>
+            <div><div class="stat-num" data-count="3">0</div><div class="stat-label">Featured Builds</div></div>
+            <div><div class="stat-num" data-count="∞">0</div><div class="stat-label">Ideas In Progress</div></div>
+          </div>
+        </div>
+
+        <div class="hud-wrap reveal">
+          <div class="hud">
+            <div class="hud-bar">
+              <span>root@re3 — terminal</span>
+              <span class="dots"><i></i><i></i><i></i></span>
+            </div>
+            <div class="terminal" id="terminal-output"></div>
+            <div class="hud-foot"><span>STATUS: <b class="text-green">ACTIVE</b></span><span>UPTIME: <b class="text-cyan">∞</b></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow reveal">01 // SELECTED WORK</div>
+        <h2 class="section-title reveal">Things I've <span>Built</span></h2>
+        <p class="section-sub reveal">A few projects that made it out of the terminal and into the wild. Every one of them started as "what if?"</p>
+        <div class="grid grid-3">
+          <a class="card project-card reveal" href="https://github.com/iamre3/SONORA" target="_blank" rel="noopener">
+            <div class="project-icon">◉</div>
+            <div class="card-index">PRJ_001 / ANDROID</div>
+            <h3>SONORA</h3>
+            <p>A premium, distraction-free Android music appliance. Your music. Nothing else.</p>
+            <div class="tags"><span class="tag cyan">HTML</span><span class="tag">Android</span><span class="tag">Audio</span></div>
+            <div class="meta"><span class="card-link">View on GitHub</span></div>
+          </a>
+          <a class="card project-card reveal" href="https://github.com/iamre3/Project-miami" target="_blank" rel="noopener">
+            <div class="project-icon">▣</div>
+            <div class="card-index">PRJ_002 / WINDOWS</div>
+            <h3>Project Miami</h3>
+            <p>A standalone PC game launcher built for Grand Theft Auto V, with a native Direct2D interface.</p>
+            <div class="tags"><span class="tag cyan">Python</span><span class="tag">C++</span><span class="tag">Assembly</span><span class="tag">Direct2D</span></div>
+            <div class="meta"><span class="card-link">View on GitHub</span></div>
+          </a>
+          <a class="card project-card reveal" href="https://github.com/iamre3/Ruby-Engine" target="_blank" rel="noopener">
+            <div class="project-icon">◆</div>
+            <div class="card-index">PRJ_003 / EXPERIMENT</div>
+            <h3>Ruby Engine</h3>
+            <p>The next iteration of the Ruby system. Under active development — watch this space.</p>
+            <div class="tags"><span class="tag cyan">In Progress</span><span class="tag">Python</span></div>
+            <div class="meta"><span class="card-link">View on GitHub</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LATEST LOG -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="eyebrow reveal">02 // FIELD NOTES</div>
+        <h2 class="section-title reveal">Latest from the <span>Log</span></h2>
+        <div class="post-list">
+          <a class="post-row reveal" href="posts/welcome.html">
+            <span class="post-date">2026.11.30</span>
+            <span><span class="post-row-title">Signal Found: Starting the Log</span><span class="post-row-excerpt">Why I'm putting my work in public and what this site is for.</span></span>
+            <span class="post-arrow">↗</span>
+          </a>
+          <a class="post-row reveal" href="posts/sonora-deep-dive.html">
+            <span class="post-date">2026.11.28</span>
+            <span><span class="post-row-title">Building SONORA: Music Without the Noise</span><span class="post-row-excerpt">The thinking behind a music player that refuses to be a social network.</span></span>
+            <span class="post-arrow">↗</span>
+          </a>
+          <a class="post-row reveal" href="posts/project-miami.html">
+            <span class="post-date">2026.11.24</span>
+            <span><span class="post-row-title">Project Miami — Rebuilding the Launcher</span><span class="post-row-excerpt">Native rendering, shader recompilation, and why I didn't use Electron.</span></span>
+            <span class="post-arrow">↗</span>
+          </a>
+        </div>
+        <div style="margin-top:34px"><a href="blog.html" class="btn btn-ghost">All Entries →</a></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-strip reveal">
+          <div class="eyebrow" style="justify-content:center">03 // OPEN CHANNEL</div>
+          <h2>Want to build something?</h2>
+          <p>I'm always up for a good idea, a hard problem, or a weird side project.</p>
+          <a href="contact.html" class="btn btn-primary">Get in Touch →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

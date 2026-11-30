@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signal Found: Starting the Log // RE3</title>
+  <meta name="description" content="Why I'm putting my work in public and what this site is for.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2305070d%22/><text x=%2250%22 y=%2272%22 font-size=%2260%22 font-family=%22monospace%22 fill=%22%2300e5ff%22 text-anchor=%22middle%22>R3</text></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="bg-fixed"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-scanlines"></div>
+  <canvas id="particles"></canvas>
+  <div id="cursor-glow"></div>
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main style="padding-top:74px">
+    <section class="section-sm">
+      <div class="container">
+        <article class="article reveal">
+          <a class="back-link" href="../blog.html">← Back to the log</a>
+          <div class="article-head">
+            <div class="article-meta">2026.11.30 // META // 3 MIN READ</div>
+            <h1>Signal Found: Starting the Log</h1>
+            <p style="font-size:18px">A place to write down what I'm building, what I learned, and what I broke along the way.</p>
+          </div>
+
+          <div class="article-body">
+            <p>I've been building things for a while without telling anyone. That's changing. This is entry zero — the point where the work becomes public in a more structured way than a commit log.</p>
+
+            <h2>Why a blog in 2026?</h2>
+            <p>Because code tells you <em>what</em> I built, but it rarely tells you <em>why</em>. The reasoning, the dead ends, the "I tried three different approaches and the fourth one worked" — that's the interesting part, and it disappears the moment a project is finished.</p>
+            <p>Also, writing things down forces me to actually understand them. You can't hand-wave a design decision in a blog post the way you can in your own head.</p>
+
+            <h2>What you'll find here</h2>
+            <ul>
+              <li><strong>Build logs</strong> — what I'm working on right now, especially Ruby Engine.</li>
+              <li><strong>Deep dives</strong> — the thinking behind projects like SONORA and Project Miami.</li>
+              <li><strong>Post-mortems</strong> — when something breaks, what caused it, and what I changed.</li>
+              <li><strong>Notes</strong> — small discoveries that don't deserve a full article but deserve to be recorded.</li>
+            </ul>
+
+            <h2>How this site works</h2>
+            <p>It's deliberately boring infrastructure. Plain HTML, CSS, and JavaScript. Every post is a single HTML file. There's no CMS, no database, no build step, no analytics, no cookies.</p>
+            <p>The whole thing lives in one GitHub repository and deploys through GitHub Pages. Push to <code>main</code> and the site updates. That's the entire pipeline.</p>
+
+            <blockquote>It should be as easy to publish a thought as it is to push a commit.</blockquote>
+
+            <h2>The rules</h2>
+            <ol>
+              <li>No corporate voice. I write how I talk.</li>
+              <li>No fake productivity. If a week was spent debugging one thing, say so.</li>
+              <li>Everything interesting links back to source code.</li>
+            </ol>
+
+            <p>That's it. If you're reading this, you're early. Stick around — there's more coming.</p>
+          </div>
+
+          <div class="article-nav">
+            <a class="back-link" href="../blog.html">← All entries</a>
+            <a class="back-link" href="sonora-deep-dive.html">Next entry →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

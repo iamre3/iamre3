@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RE3 // Projects</title>
+  <meta name="description" content="Projects built by Re3 — SONORA, Project Miami, Ruby Engine and more.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2305070d%22/><text x=%2250%22 y=%2272%22 font-size=%2260%22 font-family=%22monospace%22 fill=%22%2300e5ff%22 text-anchor=%22middle%22>R3</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-fixed"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-scanlines"></div>
+  <canvas id="particles"></canvas>
+  <div id="cursor-glow"></div>
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main style="padding-top:74px">
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow reveal">INDEX // 001</div>
+        <h2 class="section-title reveal">The <span>Projects</span></h2>
+        <p class="section-sub reveal">Everything here lives on GitHub. Click through to the source, the commits, and the messiness behind the finished thing.</p>
+
+        <div class="grid grid-2">
+          <a class="card project-card reveal" href="https://github.com/iamre3/SONORA" target="_blank" rel="noopener">
+            <div class="project-icon">◉</div>
+            <div class="card-index">PRJ_001 / ANDROID / HTML</div>
+            <h3>SONORA</h3>
+            <p>Your music. Nothing else. A premium, distraction-free Android music appliance designed for your desk or on the go.</p>
+            <p style="font-size:13px">Transforms any Android phone into a dedicated desk audio deck. No algorithmic curation, no notifications, no social feeds — just tactile controls and reactive lighting. Features an ambient palette glow that samples live album art.</p>
+            <div class="tags"><span class="tag cyan">HTML</span><span class="tag">Android</span><span class="tag">Audio</span><span class="tag">Open Source</span></div>
+            <div class="meta"><span class="card-link">Explore Repo</span></div>
+          </a>
+
+          <a class="card project-card reveal" href="https://github.com/iamre3/Project-miami" target="_blank" rel="noopener">
+            <div class="project-icon">▣</div>
+            <div class="card-index">PRJ_002 / WINDOWS / NATIVE</div>
+            <h3>Project Miami</h3>
+            <p>Standalone PC game launcher for Grand Theft Auto V built from scratch in Python and C++.</p>
+            <p style="font-size:13px">Acts as the bridge between game installation, compatibility layers, and PC hardware. Native Direct2D rendering at 60 FPS, static shader recompilation to SPIR-V, and a child process manager with live heartbeat polling.</p>
+            <div class="tags"><span class="tag cyan">Python</span><span class="tag">C++</span><span class="tag">Assembly</span><span class="tag">HLSL</span><span class="tag">Direct2D</span></div>
+            <div class="meta"><span class="card-link">Explore Repo</span></div>
+          </a>
+
+          <a class="card project-card reveal" href="https://github.com/iamre3/Ruby-Engine" target="_blank" rel="noopener">
+            <div class="project-icon">◆</div>
+            <div class="card-index">PRJ_003 / ACTIVE BUILD</div>
+            <h3>Ruby Engine</h3>
+            <p>The next generation of the Ruby system. Currently in active development.</p>
+            <p style="font-size:13px">This is the one I'm building in public. Follow the blog for progress reports, architecture decisions, and the occasional "why does this not work" entry.</p>
+            <div class="tags"><span class="tag cyan">In Progress</span><span class="tag">Python</span></div>
+            <div class="meta"><span class="card-link">Explore Repo</span></div>
+          </a>
+
+          <a class="card project-card reveal" href="https://github.com/iamre3/iamre3" target="_blank" rel="noopener">
+            <div class="project-icon">⬡</div>
+            <div class="card-index">PRJ_004 / THIS SITE</div>
+            <h3>RE3 Portfolio</h3>
+            <p>The site you're looking at. A zero-dependency, dark-mode portfolio and log that runs entirely on GitHub.</p>
+            <p style="font-size:13px">Plain HTML, CSS and JavaScript. No build step, no framework, no hosting bill. Push to the repo and GitHub Pages does the rest.</p>
+            <div class="tags"><span class="tag cyan">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+            <div class="meta"><span class="card-link">Explore Repo</span></div>
+          </a>
+        </div>
+
+        <div style="margin-top:60px" class="reveal">
+          <div class="eyebrow">LIVE FEED // GITHUB API</div>
+          <h3 style="margin-bottom:22px">Everything else is on GitHub</h3>
+          <p style="margin-bottom:26px">For the full, up-to-date picture — including experiments that never make it here — check the profile.</p>
+          <a href="https://github.com/iamre3?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost">All Repositories ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

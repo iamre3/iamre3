@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>RE3 // The Log</title>
+  <link>https://iamre3.github.io/</link>
+  <description>Field notes from Re3 — what I'm working on, what I learned, and what broke.</description>
+  <language>en</language>
+  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <atom:link href="https://iamre3.github.io/feed.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>Signal Found: Starting the Log</title>
+    <link>https://iamre3.github.io/posts/welcome.html</link>
+    <guid>https://iamre3.github.io/posts/welcome.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Why I'm putting my work in public and what this site is for.</description>
+  </item>
+
+  <item>
+    <title>Building SONORA: Music Without the Noise</title>
+    <link>https://iamre3.github.io/posts/sonora-deep-dive.html</link>
+    <guid>https://iamre3.github.io/posts/sonora-deep-dive.html</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <description>The thinking behind a music player that refuses to be a social network.</description>
+  </item>
+
+  <item>
+    <title>Project Miami — Rebuilding the Launcher</title>
+    <link>https://iamre3.github.io/posts/project-miami.html</link>
+    <guid>https://iamre3.github.io/posts/project-miami.html</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Native rendering, shader recompilation, and why I didn't use Electron.</description>
+  </item>
+</channel>
+</rss>
