@@ -6,11 +6,11 @@ const PAGE = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
 
 /* ---------- Shared header / footer ---------- */
 const NAV_ITEMS = [
-  { page: 'index.html',     label: 'Home',     href: '/index.html' },
-  { page: 'projects.html',  label: 'Projects', href: '/projects.html' },
-  { page: 'blog.html',      label: 'Blog',     href: '/blog.html' },
-  { page: 'about.html',     label: 'About',    href: '/about.html' },
-  { page: 'contact.html',   label: 'Contact',  href: '/contact.html' }
+  { page: 'index.html',     label: 'Home',     href: '/iamre3/index.html' },
+  { page: 'projects.html',  label: 'Projects', href: '/iamre3/projects.html' },
+  { page: 'blog.html',      label: 'Blog',     href: '/iamre3/blog.html' },
+  { page: 'about.html',     label: 'About',    href: '/iamre3/about.html' },
+  { page: 'contact.html',   label: 'Contact',  href: '/iamre3/contact.html' }
 ];
 
 // Posts live in /posts/ and share the blog nav state
@@ -19,7 +19,7 @@ const ACTIVE_PAGE = location.pathname.indexOf('/posts/') !== -1 ? 'blog.html' : 
 const headerHTML = `
 <header class="site-header" id="header">
   <div class="header-inner">
-    <a href="/index.html" class="logo">RE<b>3</b></a>
+    <a href="/iamre3/index.html" class="logo">RE<b>3</b></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
     <nav class="nav" id="nav">
       ${NAV_ITEMS.map(i => `<a href="${i.href}" class="${ACTIVE_PAGE === i.page ? 'active' : ''}" data-page="${i.page}">${i.label}</a>`).join('')}
@@ -33,10 +33,10 @@ const footerHTML = `
   <div class="container footer-inner">
     <p>© ${new Date().getFullYear()} RE3 — BUILT IN THE TERMINAL, SHIPPED TO THE CLOUD.</p>
     <div class="footer-links">
-      <a href="/index.html">HOME</a>
-      <a href="/projects.html">PROJECTS</a>
-      <a href="/blog.html">BLOG</a>
-      <a href="/feed.xml">RSS</a>
+      <a href="/iamre3/index.html">HOME</a>
+      <a href="/iamre3/projects.html">PROJECTS</a>
+      <a href="/iamre3/blog.html">BLOG</a>
+      <a href="/iamre3/feed.xml">RSS</a>
       <a href="https://github.com/iamre3" target="_blank" rel="noopener">GITHUB</a>
     </div>
     <p class="footer-status"><span class="pulse-dot" style="display:inline-block;width:6px;height:6px;margin-right:7px"></span> ALL SYSTEMS ONLINE</p>
