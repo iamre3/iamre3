@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Project Miami — Rebuilding the Launcher // RE3</title>
-  <meta name="description" content="Native rendering, shader recompilation, and why I didn't use Electron.">
+  <title>Project Miami — A Broken GTA VI Launcher // RE3</title>
+  <meta name="description" content="Native rendering, shader recompilation, and why the GTA VI launcher is currently broken.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2305070d%22/><text x=%2250%22 y=%2272%22 font-size=%2260%22 font-family=%22monospace%22 fill=%22%2300e5ff%22 text-anchor=%22middle%22>R3</text></svg>">
   <link rel="stylesheet" href="../css/style.css">
 </head>
@@ -24,16 +24,20 @@
           <a class="back-link" href="../blog.html">← Back to the log</a>
           <div class="article-head">
             <div class="article-meta">2026.11.24 // ENGINEERING // 7 MIN READ</div>
-            <h1>Project Miami — Rebuilding the Launcher</h1>
-            <p style="font-size:18px">Native rendering, shader recompilation, and why the obvious choice was the wrong one.</p>
+            <h1>Project Miami — A Broken GTA VI Launcher Experiment</h1>
+            <p style="font-size:18px">Native rendering, shader recompilation, and why I'm putting this one on hold.</p>
+            <p style="margin-top:18px"><span class="tag broken">STATUS: BROKEN / PAUSED</span> <span class="tag">GTA VI</span></p>
           </div>
 
           <div class="article-body">
-            <p>Project Miami is a standalone Windows launcher for Grand Theft Auto V. It manages configuration, presentation, and execution of the game on PC — without the console dashboards, emulator menus, fake statistics, and developer clutter that usually come bundled with launchers.</p>
+            <p>Project Miami is a standalone Windows launcher experiment for Grand Theft Auto VI. It manages configuration, presentation, and execution of the game on PC — or at least, that was the plan. It doesn't work right now, and I'd rather say that plainly than dress it up.</p>
+
+            <h2>What it was supposed to be</h2>
+            <p>The goal was a launcher without the console dashboards, emulator menus, fake statistics, and developer clutter that usually come bundled with this kind of tool. Just the game, the config, and the hardware — nothing in between.</p>
 
             <h2>The obvious choice</h2>
             <p>When you need a desktop UI, the default answer in 2026 is Electron. I went the other way. The interface renders natively with Direct2D and DirectWrite at 60 FPS. No web view, no bundled Chromium, no 200 MB of runtime for a settings window.</p>
-            <p>The result is a launcher that starts instantly, scales responsively, and doesn't feel like a website pretending to be an app.</p>
+            <p>In theory that gives you a launcher that starts instantly, scales responsively, and doesn't feel like a website pretending to be an app. In practice, there are still a lot of seams — and right now it's broken.</p>
 
             <h2>Three layers, one job each</h2>
             <p>Miami coordinates three specialized systems behind the scenes:</p>
@@ -61,12 +65,14 @@
 
             <blockquote>A launcher should disappear. The best compliment is that nobody thinks about it.</blockquote>
 
-            <p>Source: <a href="https://github.com/iamre3/Project-miami" target="_blank" rel="noopener">github.com/iamre3/Project-miami</a>. Still active — expect more entries as the compatibility work continues.</p>
-          </div>
+            <h2>Current status: broken, on hold</h2>
+            <p>This project is not working at the moment. The compatibility layer and the GTA VI side of things need a lot more work before it's usable, and I've paused it rather than shipping something that pretends to be finished.</p>
+            <p>I'm leaving the source public at <a href="https://github.com/iamre3/Project-miami" target="_blank" rel="noopener">github.com/iamre3/Project-miami</a>. If you want to dig through it, find the bug, or tell me I was wrong about something, open an issue. That's the useful part of an open internet — failed experiments stay readable.</p>
 
-          <div class="article-nav">
-            <a class="back-link" href="../blog.html">← All entries</a>
-            <a class="back-link" href="welcome.html">First entry →</a>
+            <div class="article-nav">
+              <a class="back-link" href="../blog.html">← All entries</a>
+              <a class="back-link" href="welcome.html">First entry →</a>
+            </div>
           </div>
         </article>
       </div>

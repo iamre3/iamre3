@@ -132,10 +132,10 @@ if (term) {
     { t: '<span class="prompt">re3@matrix</span><span class="out">:</span><span class="path">~/portfolio</span><span class="out">$ whoami</span>' },
     { t: '<span class="out">&gt; R33 — builder of things, breaker of assumptions.</span>', d: 260 },
     { t: '<span class="prompt">re3@matrix</span><span class="out">:</span><span class="path">~/portfolio</span><span class="out">$ cat mission.txt</span>', d: 260 },
-    { t: '<span class="out">&gt; Ship fast. Learn faster. Leave the code better than I found it.</span>', d: 260 },
+    { t: '<span class="out">&gt; Ship fast. Learn faster. Keep the web open.</span>', d: 260 },
     { t: '<span class="prompt">re3@matrix</span><span class="out">:</span><span class="path">~/portfolio</span><span class="out">$ ls projects/</span>', d: 260 },
-    { t: '<span class="ok">SONORA</span>  <span class="out">Project-miami</span>  <span class="ok">Ruby-Engine</span>', d: 260 },
-    { t: '<span class="out">&gt; 3 projects loaded. 0 blockers.</span>', d: 260 },
+    { t: '<span class="ok">SONORA</span>  <span class="out">Project-miami (broken)</span>  <span class="ok">Ruby-Engine</span>', d: 260 },
+    { t: '<span class="out">&gt; 3 projects loaded. 1 known broken.</span>', d: 260 },
     { t: '<span class="prompt">re3@matrix</span><span class="out">:</span><span class="path">~/portfolio</span><span class="out">$ <span class="cursor"></span></span>', d: 260 }
   ];
   let i = 0;

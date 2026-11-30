@@ -25,11 +25,11 @@
   </item>
 
   <item>
-    <title>Project Miami — Rebuilding the Launcher</title>
+    <title>Project Miami — A Broken GTA VI Launcher Experiment</title>
     <link>https://iamre3.github.io/iamre3/posts/project-miami.html</link>
     <guid>https://iamre3.github.io/iamre3/posts/project-miami.html</guid>
     <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Native rendering, shader recompilation, and why I didn't use Electron.</description>
+    <description>Native rendering, shader recompilation, and why the GTA VI launcher is currently broken.</description>
   </item>
 </channel>
 </rss>
